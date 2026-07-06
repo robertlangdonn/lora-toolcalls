@@ -1,0 +1,12 @@
+# personal learning journal — NOT for the public repo
+LEARNING-LOG.md
+
+# trained artifacts (derivable via train.sh / mlx_lm fuse — don't commit)
+adapters/
+fused/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
